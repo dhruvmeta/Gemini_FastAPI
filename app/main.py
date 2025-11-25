@@ -62,7 +62,7 @@ async def fetch_sector_news(sector: str):
 # -------------------------------------------------------
 # GEMINI CLIENT (NEW SDK)
 # -------------------------------------------------------
-client = genai.Client(api_key="AIzaSyAy27fiRPh-ltrMUwdXmzRrkJfF_DRztRQ")
+client = genai.Client(api_key="API_KEY")
 
 
 # -------------------------------------------------------
